@@ -1,0 +1,95 @@
+const navToggle = document.querySelector(".nav-toggle");
+const mobileToggleBar = document.querySelector(".mobile-toggle-bar");
+const navLinks = document.querySelector(".nav-links");
+const menuLinks = document.querySelectorAll(".nav-links a");
+const contactForm = document.querySelector("#contactForm");
+const formStatus = document.querySelector(".form-status");
+const loginForm = document.querySelector("#loginForm");
+const registerForm = document.querySelector("#registerForm");
+const loginStatus = document.querySelector(".login-status");
+const registerStatus = document.querySelector(".register-status");
+const themeToggle = document.querySelector(".theme-toggle");
+const themeLabel = document.querySelector(".theme-label");
+const storedTheme = localStorage.getItem("portfolio-theme");
+
+const applyTheme = (theme) => {
+  const isDark = theme === "dark";
+
+  document.documentElement.dataset.theme = theme;
+
+  if (themeToggle && themeLabel) {
+    themeToggle.setAttribute("aria-pressed", String(isDark));
+    themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+    themeLabel.textContent = isDark ? "Dark" : "Light";
+  }
+};
+
+if (storedTheme === "dark" || storedTheme === "light") {
+  applyTheme(storedTheme);
+} else {
+  applyTheme("light");
+}
+
+const setMenuState = (isOpen) => {
+  if (navToggle) {
+    navToggle.setAttribute("aria-expanded", String(isOpen));
+    navToggle.classList.toggle("is-open", isOpen);
+  }
+
+  if (mobileToggleBar) {
+    mobileToggleBar.setAttribute("aria-expanded", String(isOpen));
+    mobileToggleBar.classList.toggle("is-open", isOpen);
+  }
+
+  if (navLinks) {
+    navLinks.classList.toggle("is-open", isOpen);
+  }
+};
+
+const toggleMenu = () => {
+  const isOpen = navLinks?.classList.contains("is-open");
+  setMenuState(!isOpen);
+};
+
+if (navLinks) {
+  navToggle?.addEventListener("click", toggleMenu);
+  mobileToggleBar?.addEventListener("click", toggleMenu);
+
+  menuLinks.forEach((link) => {
+    link.addEventListener("click", () => {
+      setMenuState(false);
+    });
+  });
+}
+
+themeToggle?.addEventListener("click", () => {
+  const currentTheme = document.documentElement.dataset.theme === "dark" ? "dark" : "light";
+  const nextTheme = currentTheme === "dark" ? "light" : "dark";
+
+  localStorage.setItem("portfolio-theme", nextTheme);
+  applyTheme(nextTheme);
+});
+
+if (contactForm && formStatus) {
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    contactForm.reset();
+    formStatus.textContent = "Thanks. Your message is ready to be connected to a backend or email service.";
+  });
+}
+
+if (loginForm && loginStatus) {
+  loginForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    loginForm.reset();
+    loginStatus.textContent = "Login details received. Connect this form to your backend to authenticate users.";
+  });
+}
+
+if (registerForm && registerStatus) {
+  registerForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    registerForm.reset();
+    registerStatus.textContent = "Registration details received. Connect this form to your backend to create accounts.";
+  });
+}

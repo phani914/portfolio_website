@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A responsive personal portfolio with about, skills, projects, and contact sections."
+    />
+    <title>Portfolio | Creative Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Portfolio home">
+          <span class="brand-mark">P</span>
+          <span class="brand-text">Portfolio</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-controls="primary-menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <button
+          class="mobile-toggle-bar"
+          type="button"
+          aria-label="Toggle mobile navigation"
+          aria-controls="primary-menu"
+          aria-expanded="false"
+        >
+          <span>Menu</span>
+          <i aria-hidden="true"></i>
+        </button>
+
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+        >
+          <span class="theme-track" aria-hidden="true">
+            <span class="theme-thumb">
+              <span class="theme-sun"></span>
+              <span class="theme-moon"></span>
+            </span>
+          </span>
+          <span class="theme-label">Light</span>
+        </button>
+
+        <div class="nav-links" id="primary-menu">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <a class="auth-nav-button" href="auth.html">Login / Register</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Designer minded developer</p>
+          <h1 id="hero-title">Building digital experiences that feel precise, useful, and memorable.</h1>
+          <p class="hero-lede">
+            I craft responsive websites, thoughtful interfaces, and polished front-end systems that help ideas move from rough sketch to real product.
+          </p>
+          <div class="hero-actions" aria-label="Primary calls to action">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="#contact">Start a Project</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Portfolio highlights">
+          <div
+            class="hero-photo"
+            role="img"
+            aria-label="Creative workspace with a laptop, design notes, and warm desk lighting"
+          ></div>
+          <div class="orbit-card main-card">
+            <span class="card-kicker">Now crafting</span>
+            <strong>Interactive portfolio experiences</strong>
+            <p>Fast, responsive, accessible, and built with clear visual rhythm.</p>
+          </div>
+          <div class="mini-stat stat-a">
+            <span>18+</span>
+            <small>UI builds</small>
+          </div>
+          <div class="mini-stat stat-b">
+            <span>96%</span>
+            <small>Performance focus</small>
+          </div>
+          <div class="skill-chip chip-a">HTML</div>
+          <div class="skill-chip chip-b">CSS</div>
+          <div class="skill-chip chip-c">JavaScript</div>
+        </div>
+      </section>
+
+      <section class="about section-wrap" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">About Me</p>
+          <h2 id="about-title">A clean thinker with a soft spot for bold interfaces.</h2>
+        </div>
+        <div class="about-grid">
+          <p>
+            I enjoy turning complex requirements into simple, inviting web experiences. My work blends layout discipline, strong typography, responsive behavior, and small interactive details that make a page feel alive.
+          </p>
+          <div class="about-points">
+            <div>
+              <span>01</span>
+              <strong>Strategy first</strong>
+              <p>Every section has a clear purpose, visual priority, and user path.</p>
+            </div>
+            <div>
+              <span>02</span>
+              <strong>Device ready</strong>
+              <p>Layouts adapt smoothly from phone screens to wide desktop displays.</p>
+            </div>
+            <div>
+              <span>03</span>
+              <strong>Detail polished</strong>
+              <p>Spacing, alignment, contrast, and motion are treated as product quality.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills section-wrap" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Skills Section</p>
+          <h2 id="skills-title">Tools and strengths I bring into each build.</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-image ui-image" aria-hidden="true"></div>
+            <span class="skill-icon">UI</span>
+            <h3>Interface Design</h3>
+            <p>Wireframes, responsive layouts, visual hierarchy, and component systems.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-image code-image" aria-hidden="true"></div>
+            <span class="skill-icon">FE</span>
+            <h3>Front-End Development</h3>
+            <p>Semantic HTML, modern CSS, JavaScript interactions, and clean structure.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-image polish-image" aria-hidden="true"></div>
+            <span class="skill-icon">PX</span>
+            <h3>Pixel Polish</h3>
+            <p>Careful spacing, accessible colors, readable type, and consistent alignment.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-image responsive-image" aria-hidden="true"></div>
+            <span class="skill-icon">RS</span>
+            <h3>Responsive Systems</h3>
+            <p>Fluid grids, mobile navigation, flexible cards, and cross-device optimization.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects section-wrap" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow">Projects Gallery</p>
+            <h2 id="projects-title">Selected work with distinct layouts and practical outcomes.</h2>
+          </div>
+          <a class="text-link" href="#contact">Discuss your idea</a>
+        </div>
+        <div class="project-gallery">
+          <article class="project-card featured">
+            <div class="project-art dashboard-art"></div>
+            <div class="project-content">
+              <span>Dashboard</span>
+              <h3>Analytics Command Center</h3>
+              <p>A dense, scannable reporting surface for tracking metrics, insights, and team priorities.</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-art studio-art"></div>
+            <div class="project-content">
+              <span>Brand Site</span>
+              <h3>Studio Launch Page</h3>
+              <p>A modern homepage with crisp messaging, visual storytelling, and responsive sections.</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-art app-art"></div>
+            <div class="project-content">
+              <span>Web App</span>
+              <h3>Task Flow Builder</h3>
+              <p>An interactive planner focused on simple controls, readable states, and fast daily use.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section-wrap" id="contact" aria-labelledby="contact-title">
+        <div class="contact-panel">
+          <div class="contact-copy">
+            <p class="eyebrow">Contact Form</p>
+            <h2 id="contact-title">Have a concept ready to shape?</h2>
+            <p>
+              Send a short note with your project details and I will help turn it into a clear, polished web experience.
+            </p>
+            <div class="contact-meta">
+              <span>Available for freelance and collaborations</span>
+              <span>Response within 24 hours</span>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="5" placeholder="Tell me about the project" required></textarea>
+            </label>
+            <button class="button primary form-button" type="submit">Send Message</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand footer-logo" href="#top" aria-label="Portfolio home">
+            <span class="brand-mark">P</span>
+            <span class="brand-text">Portfolio</span>
+          </a>
+          <p>
+            Creative front-end portfolio focused on clean structure, responsive layouts, and memorable digital experiences.
+          </p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Explore</h3>
+          <a href="#about">About Me</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Services</h3>
+          <span>Portfolio Websites</span>
+          <span>Landing Pages</span>
+          <span>Responsive UI</span>
+          <span>Front-End Builds</span>
+        </div>
+
+        <div class="footer-column">
+          <h3>Contact</h3>
+          <a href="mailto:hello@example.com">hello@example.com</a>
+          <a href="tel:+10000000000">+1 000 000 0000</a>
+          <span>Available worldwide</span>
+          <a class="back-link" href="#top">Back to top</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Designed with care for every screen size.</p>
+        <div class="footer-socials" aria-label="Social links">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="GitHub">gh</a>
+          <a href="#" aria-label="Dribbble">db</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
