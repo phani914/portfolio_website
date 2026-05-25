@@ -10,6 +10,8 @@ const loginStatus = document.querySelector(".login-status");
 const registerStatus = document.querySelector(".register-status");
 const themeToggle = document.querySelector(".theme-toggle");
 const themeLabel = document.querySelector(".theme-label");
+const galleryFilters = document.querySelectorAll(".gallery-filter");
+const projectCards = document.querySelectorAll(".project-card");
 const storedTheme = localStorage.getItem("portfolio-theme");
 
 const applyTheme = (theme) => {
@@ -70,11 +72,42 @@ themeToggle?.addEventListener("click", () => {
   applyTheme(nextTheme);
 });
 
+galleryFilters.forEach((filterButton) => {
+  filterButton.addEventListener("click", () => {
+    const selectedFilter = filterButton.dataset.filter;
+
+    galleryFilters.forEach((button) => {
+      const isActive = button === filterButton;
+
+      button.classList.toggle("is-active", isActive);
+      button.setAttribute("aria-pressed", String(isActive));
+    });
+
+    projectCards.forEach((card) => {
+      const categories = card.dataset.category?.split(" ") || [];
+      const shouldShow = selectedFilter === "all" || categories.includes(selectedFilter);
+
+      card.hidden = !shouldShow;
+    });
+  });
+});
+
 if (contactForm && formStatus) {
   contactForm.addEventListener("submit", (event) => {
     event.preventDefault();
+    contactForm.classList.add("was-validated");
+
+    if (!contactForm.checkValidity()) {
+      contactForm.reportValidity();
+      return;
+    }
+
+    const formData = new FormData(contactForm);
+    const name = String(formData.get("name") || "there").trim();
+
     contactForm.reset();
-    formStatus.textContent = "Thanks. Your message is ready to be connected to a backend or email service.";
+    contactForm.classList.remove("was-validated");
+    formStatus.textContent = `Thanks, ${name}. Your project inquiry is ready to be connected to an email or backend service.`;
   });
 }
 

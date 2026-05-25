@@ -14,6 +14,12 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap"
       rel="stylesheet"
     />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
@@ -181,29 +187,85 @@
           </div>
           <a class="text-link" href="#contact">Discuss your idea</a>
         </div>
+
+        <div class="gallery-controls" aria-label="Filter projects">
+          <button class="gallery-filter is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="gallery-filter" type="button" data-filter="web" aria-pressed="false">Websites</button>
+          <button class="gallery-filter" type="button" data-filter="app" aria-pressed="false">Apps</button>
+          <button class="gallery-filter" type="button" data-filter="brand" aria-pressed="false">Brand</button>
+        </div>
+
         <div class="project-gallery">
-          <article class="project-card featured">
+          <article class="project-card featured" data-category="app">
             <div class="project-art dashboard-art"></div>
             <div class="project-content">
               <span>Dashboard</span>
               <h3>Analytics Command Center</h3>
               <p>A dense, scannable reporting surface for tracking metrics, insights, and team priorities.</p>
+              <div class="project-meta">
+                <small>Product Strategy</small>
+                <small>Responsive UI</small>
+              </div>
             </div>
           </article>
-          <article class="project-card">
+          <article class="project-card" data-category="web brand">
             <div class="project-art studio-art"></div>
             <div class="project-content">
               <span>Brand Site</span>
               <h3>Studio Launch Page</h3>
               <p>A modern homepage with crisp messaging, visual storytelling, and responsive sections.</p>
+              <div class="project-meta">
+                <small>Landing Page</small>
+                <small>Art Direction</small>
+              </div>
             </div>
           </article>
-          <article class="project-card">
+          <article class="project-card" data-category="app">
             <div class="project-art app-art"></div>
             <div class="project-content">
               <span>Web App</span>
               <h3>Task Flow Builder</h3>
               <p>An interactive planner focused on simple controls, readable states, and fast daily use.</p>
+              <div class="project-meta">
+                <small>JavaScript</small>
+                <small>Workflow UX</small>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-category="web">
+            <div class="project-art commerce-art"></div>
+            <div class="project-content">
+              <span>Ecommerce</span>
+              <h3>Product Detail System</h3>
+              <p>A polished product browsing experience with modular content, sharp hierarchy, and mobile-first cards.</p>
+              <div class="project-meta">
+                <small>Catalog UI</small>
+                <small>Conversion</small>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-category="brand web">
+            <div class="project-art editorial-art"></div>
+            <div class="project-content">
+              <span>Editorial</span>
+              <h3>Magazine Portfolio</h3>
+              <p>An image-led portfolio format that balances long-form storytelling with fast project discovery.</p>
+              <div class="project-meta">
+                <small>Content Design</small>
+                <small>Typography</small>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-category="app">
+            <div class="project-art mobile-art"></div>
+            <div class="project-content">
+              <span>Mobile UI</span>
+              <h3>Habit Tracker Concept</h3>
+              <p>A compact daily tracking interface with clear progress states, gentle motion, and accessible controls.</p>
+              <div class="project-meta">
+                <small>Prototype</small>
+                <small>Design System</small>
+              </div>
             </div>
           </article>
         </div>
@@ -223,18 +285,52 @@
             </div>
           </div>
 
-          <form class="contact-form" id="contactForm">
+          <form class="contact-form needs-validation" id="contactForm" novalidate>
+            <div class="form-row row g-3">
+              <label class="col-md-6">
+                Name
+                <input class="form-control" type="text" name="name" placeholder="Your name" autocomplete="name" required />
+              </label>
+              <label class="col-md-6">
+                Email
+                <input class="form-control" type="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+              </label>
+            </div>
             <label>
-              Name
-              <input type="text" name="name" placeholder="Your name" required />
+              Project Type
+              <select class="form-select" name="projectType" required>
+                <option value="">Choose a project type</option>
+                <option value="portfolio">Portfolio website</option>
+                <option value="landing-page">Landing page</option>
+                <option value="web-app">Web app interface</option>
+                <option value="redesign">Website redesign</option>
+              </select>
             </label>
-            <label>
-              Email
-              <input type="email" name="email" placeholder="you@example.com" required />
-            </label>
+            <div class="form-row row g-3">
+              <label class="col-md-6">
+                Budget
+                <select class="form-select" name="budget" required>
+                  <option value="">Select range</option>
+                  <option value="under-1000">Under $1,000</option>
+                  <option value="1000-3000">$1,000 - $3,000</option>
+                  <option value="3000-7000">$3,000 - $7,000</option>
+                  <option value="7000-plus">$7,000+</option>
+                </select>
+              </label>
+              <label class="col-md-6">
+                Timeline
+                <select class="form-select" name="timeline" required>
+                  <option value="">Select timing</option>
+                  <option value="asap">As soon as possible</option>
+                  <option value="one-month">Within 1 month</option>
+                  <option value="two-three-months">2-3 months</option>
+                  <option value="flexible">Flexible</option>
+                </select>
+              </label>
+            </div>
             <label>
               Message
-              <textarea name="message" rows="5" placeholder="Tell me about the project" required></textarea>
+              <textarea class="form-control" name="message" rows="5" placeholder="Tell me about the project goals, audience, and must-have features" minlength="20" required></textarea>
             </label>
             <button class="button primary form-button" type="submit">Send Message</button>
             <p class="form-status" role="status" aria-live="polite"></p>
@@ -290,6 +386,11 @@
       </div>
     </footer>
 
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
     <script src="js/main.js"></script>
   </body>
 </html>
