@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Detailed overview of portfolio skills including interface design, front-end development, pixel polish, and responsive systems."
+    />
+    <title>Skill Details | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="Portfolio home">
+          <span class="brand-mark">P</span>
+          <span class="brand-text">Portfolio</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-controls="primary-menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <button
+          class="mobile-toggle-bar"
+          type="button"
+          aria-label="Toggle mobile navigation"
+          aria-controls="primary-menu"
+          aria-expanded="false"
+        >
+          <span>Menu</span>
+          <i aria-hidden="true"></i>
+        </button>
+
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+        >
+          <span class="theme-track" aria-hidden="true">
+            <span class="theme-thumb">
+              <span class="theme-sun"></span>
+              <span class="theme-moon"></span>
+            </span>
+          </span>
+          <span class="theme-label">Light</span>
+        </button>
+
+        <div class="nav-links" id="primary-menu">
+          <a href="index.html">Home</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#skills" aria-current="page">Skills</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#contact">Contact</a>
+          <a class="auth-nav-button" href="auth.html">Login / Register</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="skill-detail-hero section-wrap" aria-labelledby="skill-detail-title">
+        <div class="skill-detail-copy">
+          <p class="eyebrow">Skill Details</p>
+          <h1 id="skill-detail-title">The practical craft behind every polished interface.</h1>
+          <p class="hero-lede">
+            A closer look at how strategy, front-end code, visual polish, and responsive systems come together to make portfolio work feel clear and complete.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="index.html#contact">Start a Project</a>
+            <a class="button secondary" href="index.html#skills">Back to Skills</a>
+          </div>
+        </div>
+
+        <div class="skill-detail-panel" aria-label="Skill summary">
+          <span>Core Stack</span>
+          <strong>HTML · CSS · JavaScript · UI Systems</strong>
+          <p>Built around accessible structure, strong typography, responsive behavior, and motion that supports the content.</p>
+        </div>
+      </section>
+
+      <section class="skill-detail-list section-wrap" aria-label="Detailed skill breakdown">
+        <article class="skill-detail-card" id="interface-design">
+          <div class="skill-detail-media ui-image" aria-hidden="true"></div>
+          <div class="skill-detail-content">
+            <span class="skill-icon">UI</span>
+            <p class="eyebrow">Interface Design</p>
+            <h2>Designing screens with clear hierarchy and confident flow.</h2>
+            <p>
+              I shape pages around user goals, readable sections, and reusable visual patterns so every screen has a clear purpose from the first glance.
+            </p>
+            <div class="detail-tags">
+              <span>Wireframes</span>
+              <span>Visual hierarchy</span>
+              <span>Component thinking</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="skill-detail-card" id="front-end-development">
+          <div class="skill-detail-media code-image" aria-hidden="true"></div>
+          <div class="skill-detail-content">
+            <span class="skill-icon">FE</span>
+            <p class="eyebrow">Front-End Development</p>
+            <h2>Turning design direction into responsive, maintainable code.</h2>
+            <p>
+              I build with semantic HTML, modern CSS, and focused JavaScript interactions that keep the interface fast, accessible, and easy to extend.
+            </p>
+            <div class="detail-tags">
+              <span>Semantic HTML</span>
+              <span>Modern CSS</span>
+              <span>JavaScript UI</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="skill-detail-card" id="pixel-polish">
+          <div class="skill-detail-media polish-image" aria-hidden="true"></div>
+          <div class="skill-detail-content">
+            <span class="skill-icon">PX</span>
+            <p class="eyebrow">Pixel Polish</p>
+            <h2>Refining the details that make an interface feel premium.</h2>
+            <p>
+              I tune spacing, alignment, contrast, hover states, animation timing, and typography until the page feels intentional across every interaction.
+            </p>
+            <div class="detail-tags">
+              <span>Spacing systems</span>
+              <span>Motion polish</span>
+              <span>Accessible contrast</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="skill-detail-card" id="responsive-systems">
+          <div class="skill-detail-media responsive-image" aria-hidden="true"></div>
+          <div class="skill-detail-content">
+            <span class="skill-icon">RS</span>
+            <p class="eyebrow">Responsive Systems</p>
+            <h2>Building layouts that stay composed from mobile to desktop.</h2>
+            <p>
+              I use fluid grids, flexible media, stable spacing, and mobile-first navigation patterns so the experience holds up on real screens.
+            </p>
+            <div class="detail-tags">
+              <span>Fluid grids</span>
+              <span>Mobile navigation</span>
+              <span>Cross-device QA</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="skill-process section-wrap" aria-labelledby="process-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Working Style</p>
+          <h2 id="process-title">A simple process for moving from idea to launch-ready UI.</h2>
+        </div>
+        <div class="process-grid">
+          <div>
+            <span>01</span>
+            <strong>Map the goal</strong>
+            <p>Clarify audience, page purpose, content priority, and the strongest path through the experience.</p>
+          </div>
+          <div>
+            <span>02</span>
+            <strong>Build the system</strong>
+            <p>Create reusable sections, responsive rules, interaction states, and accessible structure.</p>
+          </div>
+          <div>
+            <span>03</span>
+            <strong>Polish the feel</strong>
+            <p>Refine spacing, motion, contrast, and small details until the site feels calm and finished.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand footer-logo" href="index.html" aria-label="Portfolio home">
+            <span class="brand-mark">P</span>
+            <span class="brand-text">Portfolio</span>
+          </a>
+          <p>
+            Creative front-end portfolio focused on clean structure, responsive layouts, and memorable digital experiences.
+          </p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Explore</h3>
+          <a href="index.html#about">About Me</a>
+          <a href="index.html#skills">Skills</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#contact">Contact</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Services</h3>
+          <span>Portfolio Websites</span>
+          <span>Landing Pages</span>
+          <span>Responsive UI</span>
+          <span>Front-End Builds</span>
+        </div>
+
+        <div class="footer-column">
+          <h3>Contact</h3>
+          <a href="mailto:hello@example.com">hello@example.com</a>
+          <a href="tel:+10000000000">+1 000 000 0000</a>
+          <span>Available worldwide</span>
+          <a class="back-link" href="#top">Back to top</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Designed with care for every screen size.</p>
+        <div class="footer-socials" aria-label="Social links">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="GitHub">gh</a>
+          <a href="#" aria-label="Dribbble">db</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
